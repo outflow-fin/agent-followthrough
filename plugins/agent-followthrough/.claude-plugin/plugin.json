@@ -1,0 +1,17 @@
+{
+  "name": "agent-followthrough",
+  "displayName": "Agent Followthrough",
+  "version": "0.6.0",
+  "description": "Helps real estate agents keep up with clients: who is waiting on a reply, where each deal and showing stands, showing messages, and seller updates. Ask in your own language, such as Korean. Drafts only, never sends.",
+  "author": {
+    "name": "Nathan Kim"
+  },
+  "keywords": [
+    "real estate",
+    "realtor",
+    "follow-up",
+    "showings",
+    "client communication",
+    "korean"
+  ]
+}

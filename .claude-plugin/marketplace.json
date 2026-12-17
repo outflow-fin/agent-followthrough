@@ -1,0 +1,14 @@
+{
+  "name": "agent-followthrough",
+  "description": "Plugins that help real estate agents keep up with clients",
+  "owner": {
+    "name": "Nathan Kim"
+  },
+  "plugins": [
+    {
+      "name": "agent-followthrough",
+      "source": "./plugins/agent-followthrough",
+      "description": "Daily triage, deal and showing status, showing messages, and seller updates for real estate agents. Drafts only."
+    }
+  ]
+}

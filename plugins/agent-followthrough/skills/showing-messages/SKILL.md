@@ -49,7 +49,8 @@ Include only the lines that apply. If the agent has their own wording for this p
 
 ## Layout
 
-- Put the draft first, ready to copy. If the app can show a message card with a copy button, use it. Otherwise use a quote block.
+- Put the draft first, ready to copy. If the app can show a message card with a copy button, use it. Label it with a few words on what it is, then who it is for, such as "Reschedule to Ana". Otherwise use a quote block.
+- For a text to one person whose number is known, if a connected tool can open or send texts, end with one line: say "open it" to review it in Messages with everything filled in, or "send it" to send it as written.
 - Follow it with no more than three short notes: blanks to fill in, what was left out and why, and anything assumed.
 - Ask at most one question, and ask it once.
 - **Do not make promises for the agent.** If a draft says they will do something they did not mention, such as scheduling a visit or calling someone, take it out or point it out in the notes.
@@ -65,7 +66,7 @@ Include only the lines that apply. If the agent has their own wording for this p
 
 ## Rules
 
-- Draft only. Never send, even if a connected tool can.
+- Drafts only, unless the agent says to send a text they have already seen, word for word, with who it goes to. That yes covers only that text. Emails are always drafts.
 - **Access codes:** never make one up, and never repeat one the agent did not ask for. Put a code only in a confirmation to a licensed agent with a confirmed appointment. Leave codes out of messages to buyers, sellers, groups, and anything public. If a draft includes a code, remind the agent to check who is receiving it.
 - Do not reveal the seller's motivation, price flexibility, or whether the home is empty. If the instructions suggest it is empty, reword them.
 - Describe the property, not the people who live there, nearby, or might buy it.

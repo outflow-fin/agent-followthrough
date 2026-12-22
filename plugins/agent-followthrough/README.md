@@ -4,7 +4,7 @@ Agent Followthrough helps residential real estate agents keep client communicati
 
 It writes drafts for you to review and send. It acts in only two ways:
 
-- **Showing requests:** after showing you the exact texts and times, it can send them through a connected texting tool, or book them in ShowingTime, once you say yes.
+- **Texts and showing requests:** after showing you the exact words and who they go to, it can send texts through a connected texting tool, or book a showing in ShowingTime, once you say yes. It can also open a draft in Messages with everything filled in, so you just press Return. Emails are always drafts.
 - **Your calendar:** when you check on showings, confirmed ones go on your own calendar. Tell it if you don't want that. It sends invites to other people only after a yes.
 
 ## What it does
@@ -70,7 +70,7 @@ The plugin is written instructions plus a list of three optional connectors that
 - It can miss things. Check anything tied to a contract deadline against the contract itself.
 - Home pricing writes private notes for you, not a report for your client. It gives a first price, asks up to five questions that only you can answer, and makes a client CMA only if you ask. It is an opinion for you to review, not an appraisal.
 - It never changes anything in the MLS, and never accepts a website's terms for you.
-- Sending needs a connected tool that can send texts, such as Agent Followthrough Texts 0.2.0 or later. It can't attach photos or files, such as a business card.
+- Sending needs a connected tool that can send texts, such as Agent Followthrough Texts. It can't attach photos or files, such as a business card.
 - It does not give legal, tax, or lending advice.
 - Its fair housing checks are a second look, not a legal review.
 - Check drafts in a language you don't read with someone who does. Contracts and disclosures need your brokerage's own translation process.

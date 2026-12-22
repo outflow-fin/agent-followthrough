@@ -35,6 +35,8 @@ Find out which email account is connected and name it. Many agents have a person
 
 **If texts are not connected and they want them,** give these steps with the link, and nothing more. It needs a Mac.
 
+**If the app can show a step card, use one for these steps.** Links may not work inside a card, so put the download link on its own line right above it, as "[Download Agent Followthrough Texts](link)", and start the card with "Download the file above". Do not repeat the steps in text. If there is no step card, use a numbered list.
+
 1. Download it: https://github.com/outflow-fin/agent-followthrough/raw/main/downloads/agent-followthrough-texts.mcpb
 2. Double-click the file and choose Install.
 3. In System Settings, open Privacy & Security, then Full Disk Access, and turn on Claude.

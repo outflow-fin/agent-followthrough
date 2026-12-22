@@ -100,7 +100,7 @@ After the plan and texts, ask one question that covers everything Claude can do,
 ### 8. Finish
 
 - In one line, say that once replies come in, they can ask "any replies on the showings?" to get statuses and put confirmed ones on the calendar.
-- If no signed buyer agreement has come up, add one line: many MLSs require one before a tour.
+- If no signed buyer agreement has come up, add one line: many MLSs require one before a tour. Offer to prepare it.
 
 ## If a home says no
 

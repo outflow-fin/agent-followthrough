@@ -1,12 +1,18 @@
 ---
 name: get-set-up
 description: >-
-  Walks a real estate agent through setting up Agent Followthrough. Use when an agent says "set me up", "get me set up", "how do I use this plugin", "what do I need to connect", "which connectors do I need", or asks what Agent Followthrough can do. Works in any language, such as "세팅해줘" or "이거 어떻게 써?" in Korean.
+  Walks a real estate agent through setting up Agent Followthrough. Use when an agent says "set me up", "get me set up", "how do I use this plugin", "what do I need to connect", "which connectors do I need", or asks what Agent Followthrough can do. Also shows the patch notes when an agent asks "what's new", "what changed in the update", or "which version do I have". Works in any language, such as "세팅해줘", "이거 어떻게 써?", or "뭐가 바뀌었어?" in Korean.
 ---
 
 # Get set up
 
 Get the agent to one useful result in a few minutes. Keep it to a short checklist, not a tour.
+
+## If they ask what's new
+
+Read `references/whats-new.md` and show the notes for the newest version, in its own sections, in the agent's language. The newest version listed there is the one they have. If they name an older version they came from, include every version since. Do not run setup, and do not describe changes that are not in the file.
+
+If they expected something newer, tell them to open the marketplace in Claude's plugin settings, choose "Check for updates", then Update, and start a new chat.
 
 ## 1. Check what is connected
 
@@ -24,6 +30,7 @@ Find out which email account is connected and name it. Many agents have a person
 **Texts:** connected / paste or screenshot them
 **Zillow:** connected / optional
 **MLS lookup:** browser available / optional
+**Forms:** browser available / optional
 ```
 
 - **Email** (Gmail or Microsoft 365) is needed for daily triage and deal catch-up to work without pasting.
@@ -31,7 +38,8 @@ Find out which email account is connected and name it. Many agents have a person
 - **Texts** are optional. The companion extension, Agent Followthrough Texts, reads whole group conversations on a Mac. If a different tool for reading texts is connected, warn that some tools miss texts the agent has already opened, or lose non-English text. Version 0.2.0 and later can also send showing requests after a yes, one person at a time. Suggest keeping its "Send a text" tool set to ask first. If they text from Google Voice instead, Claude can read it at voice.google.com in a connected browser, and they send the texts themselves.
 
 - **Zillow** is optional. It gives home pricing a rough starting point. It is not part of this plugin, so they add Zillow's own connector from Claude's connector directory. For a full CMA, they use the MLS lookup or attach the sales they want compared.
-- **MLS lookup** is optional. Claude can read how to book each home on a tour, and recent sales for pricing, from the agent's own signed-in MLS tab. It needs a browser Claude can use, such as Claude in Chrome on a computer. Tell them to have three things in order before using it: their MLS and broker allow it, model training is turned off for their Claude account, and they use their own MLS login. Do not open the MLS during setup.
+- **MLS lookup** is optional. Claude can read how to book each home on a tour, and recent sales for pricing, from the agent's own signed-in MLS tab. It can also enter a new listing there as an incomplete draft. It needs a browser Claude can use, such as Claude in Chrome on a computer. Tell them to have three things in order before using it: their MLS and broker allow it, model training is turned off for their Claude account, and they use their own MLS login. Do not open the MLS during setup.
+- **Forms** are optional. Claude can fill in offers, buyer agreements, and other forms as unsent drafts in the agent's own forms account, such as Glide or zipForm. It needs the same kind of browser. Tell them to check that their broker and forms site allow it, and to use their own login. Do not open the forms site during setup.
 
 **If texts are not connected and they want them,** give these steps with the link, and nothing more. It needs a Mac.
 

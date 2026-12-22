@@ -101,7 +101,7 @@ End with one line saying what was added or sent.
   If they sent a request, save this as a draft reply to it. To change that draft later, make a new reply draft and delete the old one, since editing can drop the signature and the quoted thread.
 - **To listing agents:** a nudge for anyone who has not answered, or the thing they asked for.
 
-**For texts, read `references/draft-card.md` first and use that card if the app can show it.** It fills in who the text is for. Otherwise, or for an email, use the app's own message card if there is one. Label it with a few words on what it is, then who it is for, such as "Showing request to Ana". Offer drafts for everything under "Still to do", and write the first one.
+Put each draft in a message card with a copy button if the app can show one. **The label must name the person,** after a word or two on what it is, such as "Showing request to Ana". Never leave the name off, even if the card asks for a short label. Offer drafts for everything under "Still to do", and write the first one.
 
 ## Language
 

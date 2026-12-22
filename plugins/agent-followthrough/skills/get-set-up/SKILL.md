@@ -12,7 +12,7 @@ Get the agent to one useful result in a few minutes. Keep it to a short checklis
 
 Read `references/whats-new.md` and show the notes for the newest version, in its own sections, in the agent's language. The newest version listed there is the one they have. If they name an older version they came from, include every version since. Do not run setup, and do not describe changes that are not in the file.
 
-If they expected something newer, tell them to open the marketplace in Claude's plugin settings, choose "Check for updates", then Update, and start a new chat.
+If they expected something newer, tell them to open Explore in the sidebar, then Plugins (some accounts show Plugins or Customize instead). There they find the marketplace, choose "Check for updates", then Update, and start a new chat.
 
 ## 1. Check what is connected
 
@@ -46,13 +46,13 @@ Find out which email account is connected and name it. Many agents have a person
 **If the app can show a step card, use one for these steps.** Links may not work inside a card, so put the download link on its own line right above it, as "[Download Agent Followthrough Texts](link)", and start the card with "Download the file above". Do not repeat the steps in text. If there is no step card, use a numbered list.
 
 1. Download it: https://github.com/outflow-fin/agent-followthrough/raw/main/downloads/agent-followthrough-texts.mcpb
-2. Double-click the file and choose Install.
+2. Open the file. In Claude, choose Install, then Install again.
 3. In System Settings, open Privacy & Security, then Full Disk Access, and turn on Claude.
-4. Quit and reopen Claude, then say "set me up" again to check it.
+4. Click Quit & Reopen when the Mac offers it, or quit and reopen Claude. Then say "set me up" again in a new chat to check it.
 
 If it will not install on a work plan, their plan's owner may have to allow it.
 
-For anything else missing, tell them to open this plugin's page in Claude, choose the **Connectors** tab, and connect it there. If they cannot add one on a work plan, their plan's owner has to turn it on first. Never ask for a password or a code in chat.
+For anything else missing, tell them to open Explore in the sidebar, then Plugins, then Agent Followthrough, and click Connect under **Connectors**. Some accounts show Plugins or Customize in the sidebar instead. If they cannot add one on a work plan, their plan's owner has to turn it on first. Never ask for a password or a code in chat.
 
 Before they connect work email, mention in one line that they should follow their brokerage's rules on using AI tools with client information.
 

@@ -42,16 +42,17 @@ Say "set me up" and Claude checks what is connected and what is missing. Ask any
 
 Tour plans, showing messages, showing schedules from screenshots, and seller updates work right away with nothing connected.
 
-You connect each account yourself from the plugin's Connectors tab. Connect the email address your clients use. On a Team or Enterprise plan, an owner may need to turn the connector on first.
+You connect each account yourself from the plugin's page in Claude, under Connectors. Connect the email address your clients use. On a Team or Enterprise plan, an owner may need to turn the connector on first.
 
 If you have connected a tool that reads your text messages, the skills use that too. This plugin does not include one. The separate [Agent Followthrough Texts](https://github.com/outflow-fin/agent-followthrough/raw/main/downloads/agent-followthrough-texts.mcpb) extension for Mac reads iMessage, SMS, and RCS conversations, and can send one text at a time after your yes. If you text from Google Voice, Claude can read it in a browser it can use, where you are signed in. Otherwise, attach screenshots.
 
 ### Add your texts (Mac only)
 
 1. Download [Agent Followthrough Texts](https://github.com/outflow-fin/agent-followthrough/raw/main/downloads/agent-followthrough-texts.mcpb).
-2. Double-click the file and choose Install.
+2. Open the file. In Claude, choose Install, then Install again.
 3. In System Settings, open Privacy & Security, then Full Disk Access, and turn on Claude. Apple requires you to do this yourself.
-4. Quit and reopen Claude.
+4. Click Quit & Reopen when your Mac offers it, or quit and reopen Claude yourself.
+5. Start a new chat and say "Set me up" again. Texts should say Connected.
 
 Nothing is needed on your iPhone. Your Mac has to be awake with Claude open.
 

@@ -1,7 +1,7 @@
 {
   "name": "agent-followthrough",
   "displayName": "Agent Followthrough",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "description": "Helps real estate agents keep up with clients: who is waiting on a reply, where each deal and showing stands, planning and booking showing tours, pricing a home, preparing offers and other forms, drafting MLS listings, and seller updates. Ask in your own language, such as Korean. Nothing is sent, booked, or published without your yes.",
   "author": {
     "name": "Nathan Kim"

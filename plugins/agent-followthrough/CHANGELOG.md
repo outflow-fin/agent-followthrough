@@ -2,6 +2,12 @@
 
 Patch notes for Agent Followthrough, newest first.
 
+## 0.8.1 (December 21, 2026)
+
+**Fixed**
+- Setup steps now match Claude's current menus: Explore, then Plugins. Some accounts show Plugins or Customize instead.
+- The steps for adding your texts mention the second Install button, Quit & Reopen, and how to check that it worked.
+
 ## 0.8.0 (December 21, 2026)
 
 **New**

@@ -48,7 +48,7 @@ Claude can use your own signed-in MLS tab for two things: how to book each home 
 
 1. Your MLS and your broker allow it. MLS rules on AI tools differ, and this plugin cannot check them for you. The same goes for listing records you attach.
 2. Model training is turned off for your Claude account.
-3. You are signed in with your own MLS login, not someone else's.
+3. You are signed in with your own MLS login, not someone else's. If you are helping another agent, use yours, and they make any ShowingTime requests from their own account.
 
 Delete the chat when the work is done, since it holds MLS information until you do. Pricing notes saved as a document need deleting separately. If you would rather not use this, tell Claude how to book each home, or attach the sales you want compared.
 

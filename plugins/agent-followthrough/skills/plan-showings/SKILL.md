@@ -90,7 +90,9 @@ After the plan and texts, ask one question that covers everything Claude can do,
 - Afterward, say which were delivered, sent, or failed. "Accepted" is not the same as sent, so pass on exactly what the tool reports. Do not try a failed one again another way. Do not answer replies without another yes.
 
 **ShowingTime or another scheduling service**
-- Book only in the person's own signed-in browser. If they are not signed in, or a terms page appears, stop and ask them to do that part themselves.
+- **The request has to come from the agent whose showing it is.** If the person using Claude is that agent and is signed in as themselves, book it after the yes.
+- **If someone else is setting this up for the agent,** do not book it and do not ask to. Finish everything else, then list it under "For [agent] to book", with the address, day, and time, and one line saying it needs their own MLS account. Draft a short message to the agent with those bookings, ready to send.
+- If a terms page appears, stop and ask them to do that part themselves.
 - Before submitting, check that the address, date, and time on the page match what was approved. If the time is not offered, stop and show the closest times.
 - Afterward, report what the page says: confirmed, or requested and waiting.
 - With no browser, list the home and time for them to book.
@@ -113,6 +115,11 @@ This reads the listing pages for the homes on this tour, in the agent's own brow
 > **Before using MLS lookup, make sure that:** (1) your MLS and broker allow it, (2) model training is turned off for your Claude account, and (3) you are signed in with your own MLS login.
 
 If they say any of the three is not in order, skip the lookup and finish the plan without it.
+
+**Whose login it is**
+- **The person using Claude is signed in as themselves:** go ahead, even if the work is for another agent. An assistant or teammate with their own login is fine. A name that differs from the requesting agent's is not a reason to stop.
+- **No name is shown, or it is not clear whose it is:** go ahead. The note above covers it. Do not question them about it.
+- **It is plainly someone else's login:** do not use it for the lookup. Say so in one line, then finish everything else from attached listings and public sources. Do not stop the whole job.
 
 If the MLS is Matrix, read `references/matrix.md` first.
 

@@ -44,6 +44,7 @@ Do not open the MLS or a scheduling service in a browser on your own. MLS rules 
 
 - **Go direct:** the listing says no confirmation is needed. Name the source.
 - **Confirmed:** the listing side or the scheduling service clearly agreed to the day and time. A request that was only received or sent is not confirmed, and neither is "let me ask the seller".
+- **Agent needs to book:** it goes through a scheduling service and the agent has not requested it yet. List it first under "Still to do".
 - **Waiting on them:** requested, with no clear yes.
 - **Needs an answer from us:** they asked something or suggested another time.
 - **Declined or changed:** give the new time if there is one.

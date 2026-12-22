@@ -32,7 +32,12 @@ Use this if a browser is available. **Show this first, then carry on without wai
 
 If they say any of the three is not in order, work from what they attach and public sources.
 
-- Never ask for or type a password. If the page shows a different person's name than the agent, say so and stop the lookup until they sign in as themselves.
+**Whose login it is**
+- **The person using Claude is signed in as themselves:** go ahead, even if the work is for another agent. An assistant or teammate with their own login is fine. A name that differs from the requesting agent's is not a reason to stop.
+- **No name is shown, or it is not clear whose it is:** go ahead. The note above covers it. Do not question them about it.
+- **It is plainly someone else's login:** do not use it for the lookup. Say so in one line, then finish everything else from attached listings and public sources. Do not stop the whole job.
+
+- Never ask for or type a password.
 - Check that this MLS covers the area. If it is a neighboring MLS sharing data, some sales may be missing, so check public sources for them.
 - Run only the searches this one home needs. Open only the sales that could be used. Do not export, print, download, save, or change anything.
 - If the site shows a CAPTCHA, a warning, or a block, stop and say so.

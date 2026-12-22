@@ -65,8 +65,8 @@ Checked: sources and dates covered. Not checked: anything missing.
 ## Drafts
 
 - Match how the agent writes to that person: length, greeting, emoji, and language. Look at messages they sent before.
-- If the app can show a message card with a copy button, use it for each draft. Label it with a few words on what it is, then who it is for, such as "Warm send-off to Ana" or "Open house reply to Ben".
-- **Text drafts to one person:** if a connected tool can open or send texts, end with one line: say "open it" to review it in Messages, or "send it" to send it as written. The card's own button cannot fill in who it goes to.
+- **For texts, read `references/draft-card.md` first and use that card if the app can show it.** It fills in who the text is for. For emails, or if it cannot be shown, use the app's own message card. Label it with a few words on what it is, then who it is for, such as "Warm send-off to Ana" or "Open house reply to Ben".
+- **Without that card,** if a connected tool can open or send texts, end with one line for text drafts to one person: say "open it" to review it in Messages, or "send it" to send it as written. The app's own card cannot fill in who it goes to.
   - "Open it" opens Messages on their Mac with the person and the words filled in. Open one at a time. If they are on their phone, offer sending instead.
   - "Send it" sends that exact text to that person. With more than one draft, it must be clear which one they mean.
   - For a group, they copy it into the thread themselves.

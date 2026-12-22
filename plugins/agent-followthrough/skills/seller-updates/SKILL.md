@@ -45,8 +45,8 @@ When feedback or activity points to price or condition:
 
 ## Layout
 
-- Put the draft first, ready to copy. If the app can show a message card with a copy button, use it. Label it with a few words on what it is, then who it is for, such as "Open house recap to Ana". Otherwise use a quote block.
-- For a text to one person whose number is known, if a connected tool can open or send texts, end with one line: say "open it" to review it in Messages with everything filled in, or "send it" to send it as written.
+- Put the draft first, ready to copy. **For texts, read `references/draft-card.md` first and use that card if the app can show it.** It fills in who the text is for. Otherwise, or for an email, use the app's own message card if there is one. Label it with a few words on what it is, then who it is for, such as "Open house recap to Ana". With no card at all, use a quote block.
+- Without that card, for a text to one person whose number is known, if a connected tool can open or send texts, end with one line: say "open it" to review it in Messages with everything filled in, or "send it" to send it as written.
 - Follow it with no more than three short notes: blanks to fill in, what was left out and why, and anything assumed.
 - Ask at most one question, and ask it once.
 - **Do not make promises for the agent.** If a draft says they will do something they did not mention, such as scheduling a visit or calling someone, take it out or point it out in the notes.

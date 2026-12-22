@@ -14,7 +14,7 @@ Get the agent ready to talk about a deal in under a minute.
 - If email is not connected, use what they paste, and say in one line that the write-up covers only that. Mention they can say "set me up" to connect it.
 - If two deals or people match, ask which one.
 - A thread may name the property only once, in its first message, and its title may be just a phone number. Treat later replies as being about the same property.
-- Some texting services, such as Google Voice, cannot be read from here. If messages may be there, ask for screenshots.
+- Google Voice has no connector. If messages may be there, read them at voice.google.com in a connected browser where the agent is signed in, or ask for screenshots.
 - Read the whole thread, oldest to newest. Early messages often hold the terms.
 
 ## 2. Write it up

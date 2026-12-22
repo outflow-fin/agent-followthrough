@@ -8,7 +8,7 @@
     {
       "name": "agent-followthrough",
       "source": "./plugins/agent-followthrough",
-      "description": "Daily triage, deal and showing status, showing messages, and seller updates for real estate agents. Drafts only."
+      "description": "Daily triage, deal and showing status, tour planning, home pricing, showing messages, and seller updates for real estate agents. Nothing is sent or booked without your yes."
     }
   ]
 }

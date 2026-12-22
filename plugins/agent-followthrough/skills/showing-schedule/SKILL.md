@@ -1,7 +1,7 @@
 ---
 name: showing-schedule
 description: >-
-  Builds one showing schedule from wherever the showings were arranged, such as emails, ShowingTime or other scheduling services, texts with listing agents, calendar events, or screenshots, and shows what is confirmed, waiting, or missing. Use when an agent or assistant asks about a showing tour, says "my showings" or "Saturday's showings", "which showings are confirmed", "where are we on the showings", or "put the showing schedule together". Works in any language, such as "토요일 쇼잉 어떻게 됐어?" or "쇼잉 다 컨펌됐어?" in Korean.
+  Checks replies and builds one showing schedule from wherever the showings were arranged, such as emails, ShowingTime or other scheduling services, texts with listing agents, calendar events, or screenshots, and shows what is confirmed, waiting, or missing. Use when an agent or assistant asks about a showing tour, says "my showings" or "Saturday's showings", "any replies on the showings", "which showings are confirmed", "put the showings on my calendar", "where are we on the showings", or "put the showing schedule together". To set up a new tour, use plan-showings instead. Works in any language, such as "토요일 쇼잉 어떻게 됐어?" or "쇼잉 다 컨펌됐어?" in Korean.
 ---
 
 # Showing schedule
@@ -24,7 +24,7 @@ Search by street number and the first word of the street name, such as "123 Mapl
 
 - **Email:** include automated messages from scheduling services such as ShowingTime. Those often are the confirmation, and they may sit outside the main inbox, so search all mail. Also look for replies from listing agents.
 - **Calendar:** events with the address in the title, location, or notes.
-- **Texts:** group threads with the listing agent, and automated texts from a scheduling service.
+- **Texts:** group threads with the listing agent, and automated texts from a scheduling service. Look wherever this agent texts. If that is Google Voice, use voice.google.com in a connected browser where they are signed in. Its list shows only the newest message, so open each thread for these homes. Opening one marks it read. Type nothing there.
 - **A connected CRM,** if there is one.
 - **Screenshots or pasted messages.**
 
@@ -36,17 +36,20 @@ Search by street number and the first word of the street name, such as "123 Mapl
 
 **If a showing has no proof,** say where it probably is, in one line:
 - If an assistant or teammate arranged it, the confirmation may have gone to their inbox instead.
-- It may be in the scheduling service, in Google Voice, which cannot be read from here, or agreed by phone.
+- It may be in the scheduling service, in Google Voice if no browser is connected, or agreed by phone.
 
 Do not open the MLS or a scheduling service in a browser on your own. MLS rules may limit what AI tools can do with it. Tell the agent what to check there instead.
 
 ## 3. Decide the status
 
+- **Go direct:** the listing says no confirmation is needed. Name the source.
 - **Confirmed:** the listing side or the scheduling service clearly agreed to the day and time. A request that was only received or sent is not confirmed, and neither is "let me ask the seller".
 - **Waiting on them:** requested, with no clear yes.
 - **Needs an answer from us:** they asked something or suggested another time.
 - **Declined or changed:** give the new time if there is one.
 - **No confirmation found**
+
+**Use the time in the message that was actually sent.** If a plan, draft, or calendar event shows a different time, point it out and go by the messages.
 
 Use the newest message, since a later cancellation or new time replaces an earlier confirmation. A home can be confirmed and still have something owed, such as a business card or a pre-approval letter. List those too.
 
@@ -66,13 +69,35 @@ Use the newest message, since a later cancellation or new time replaces an earli
 
 - "Confirmed by" is the source, such as "ShowingTime email" or "text from listing agent".
 - Order by time, then homes without a time.
-- Include access details, such as where the lockbox is, only if the listing agent gave them. Include an entry code only if asked.
+- Include access details, such as where the lockbox is, only if the listing agent gave them. Include an entry code the listing agent sent for this showing. If a combo lockbox has no code yet, list it under "Still to do".
 - Point out overlapping times. If there are gaps that look meant for the other homes, say so as a guess.
 - Check that the day matches the date.
 
-## 5. Offer the next message
+## 5. Put confirmed showings on the calendar
 
-- **To the agent who asked:** a short summary they can use on the day. If they sent a request, suggest replying to it, so the schedule is easy to find later.
+**An agent scheduling their own showings:** add each confirmed or go-direct showing to their calendar without asking again. Use whichever calendar is connected, such as Google Calendar, Microsoft 365, or the phone's calendar through the Claude app. If more than one is, use the one that already holds their showings.
+
+**An assistant scheduling for an agent:** each time showings are confirmed, offer to send the agent an invite for each one. Send them after a yes.
+
+Skip showings already on the calendar. If they have said they do not want this, leave the calendar alone.
+
+- **Title:** "Showing - [address]", with "(Open House)" added for an open house. Match their past showing events if they use a different style.
+- **Time:** the confirmed time, 20 minutes unless told otherwise.
+- **Location:** the full address.
+- **Notes:** how to get in, in the listing agent's own words, the entry code they sent, requests such as shoe covers or lights, then the listing agent's name and number.
+- If a detail arrives later, update the event. If a showing is cancelled or moved, say so and offer the change.
+
+**Never add a buyer or listing agent to these events,** because the notes hold access details. If they want the buyer to have an invite, make a separate one with only the time and address, after a yes.
+
+End with one line saying what was added or sent.
+
+## 6. Offer the next message
+
+- **To the agent, if an assistant set this up:** a schedule they can use on the day, in order, with the time, address, status, access, and listing agent for each home. Follow the style of earlier schedule emails if there are any. Otherwise use one numbered line per home:
+
+  `1. 10:00am - 123 Maple Ave, Brea - vacant, Supra on front door - Texted [name], [number] - Confirmed`
+
+  If they sent a request, save this as a draft reply to it. To change that draft later, make a new reply draft and delete the old one, since editing can drop the signature and the quoted thread.
 - **To listing agents:** a nudge for anyone who has not answered, or the thing they asked for.
 
 Put each draft in a message card with a copy button if the app can show one. Offer drafts for everything under "Still to do", and write the first one.
@@ -88,7 +113,9 @@ Put each draft in a message card with a copy button if the app can show one. Off
 
 ## Rules
 
-- Draft only. Never send, even if a connected tool can.
+- Emails are drafts only. A text to a listing agent may be sent with a connected tool, but only after showing the exact text and recipient and getting a yes in this chat. The yes covers only that message.
+- Calendar events as described above are the only other thing this skill creates.
+- Never put an entry code in anything a buyer will see.
 - Never click the links or buttons in a scheduling email. They can confirm, change, or cancel a showing. Do not suggest forwarding those emails either, which ShowingTime advises against. Write a summary instead.
 - Do not share why the buyers are in town, their plans, or anything else personal about them. A listing agent needs only the time, the buyer's agent, and what they asked for.
 - Do not tell one listing agent about the other homes on the tour.

@@ -1,7 +1,7 @@
 ---
 name: showing-messages
 description: >-
-  Drafts single messages real estate agents send around a property showing. For a tour of several homes, use showing-schedule instead. Use when an agent wants to confirm, reschedule, decline, or remind someone about a showing, send showing instructions, tell a seller or tenant about an appointment, or ask a buyer's agent for feedback. Works in any language, such as "토요일 11시 쇼잉 확인 문자 써줘" in Korean.
+  Drafts single messages real estate agents send around a property showing. To plan a tour, use plan-showings. To check a tour already requested, use showing-schedule. Use when an agent wants to confirm, reschedule, decline, or remind someone about a showing, send showing instructions, tell a seller or tenant about an appointment, or ask a buyer's agent for feedback. Works in any language, such as "토요일 11시 쇼잉 확인 문자 써줘" in Korean.
 ---
 
 # Showing messages

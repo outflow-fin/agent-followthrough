@@ -39,6 +39,7 @@ Sellers worry most when they hear nothing. Write updates that are honest, specif
 
 When feedback or activity points to price or condition:
 - Give the evidence first, such as the number of showings, repeated comments, and nearby sales.
+- If the agent wants a new price worked out, use home-pricing.
 - Suggest a conversation, not a decision. Pricing is for the agent and seller to settle.
 - Tell the agent if the draft leaves out something the seller should know.
 

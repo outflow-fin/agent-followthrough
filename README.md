@@ -1,6 +1,6 @@
 # Agent Followthrough
 
-A Claude plugin that helps real estate agents keep up with clients and showings. It only writes drafts and never sends anything.
+A Claude plugin that helps real estate agents keep up with clients, plan showings, and price homes. Nothing is sent or booked without your yes.
 
 ## Install
 

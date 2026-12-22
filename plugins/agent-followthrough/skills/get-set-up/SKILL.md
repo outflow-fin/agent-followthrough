@@ -17,18 +17,23 @@ Find out which email account is connected and name it. Many agents have a person
 ## 2. Show the result
 
 ```
-**Ready now:** showing messages, seller updates
+**Ready now:** showing messages, tour planning, seller updates
 
 **Email:** connected as name@example.com / not connected
 **Calendar:** connected / not connected
 **Texts:** connected / paste or screenshot them
+**Zillow:** connected / optional
+**MLS lookup:** browser available / optional
 ```
 
 - **Email** (Gmail or Microsoft 365) is needed for daily triage and deal catch-up to work without pasting.
-- **Calendar** is optional. It helps when offering showing times.
-- **Texts** are optional. The companion extension, Agent Followthrough Texts, reads whole group conversations on a Mac. If a different tool for reading texts is connected, warn that some tools miss texts the agent has already opened, or lose non-English text. Google Voice cannot be connected, so those threads need screenshots.
+- **Calendar** is optional. It helps with conflicts, and confirmed showings are added to it automatically.
+- **Texts** are optional. The companion extension, Agent Followthrough Texts, reads whole group conversations on a Mac. If a different tool for reading texts is connected, warn that some tools miss texts the agent has already opened, or lose non-English text. Version 0.2.0 and later can also send showing requests after a yes, one person at a time. Suggest keeping its "Send a text" tool set to ask first. If they text from Google Voice instead, Claude can read it at voice.google.com in a connected browser, and they send the texts themselves.
 
-For anything missing, tell them to open this plugin's page in Claude, choose the **Connectors** tab, and connect it there. If they cannot add one on a work plan, their plan's owner has to turn it on first. Never ask for a password or a code in chat.
+- **Zillow** is optional. It gives home pricing a rough starting point. It is not part of this plugin, so they add Zillow's own connector from Claude's connector directory. For a full CMA, they use the MLS lookup or attach the sales they want compared.
+- **MLS lookup** is optional. Claude can read how to book each home on a tour, and recent sales for pricing, from the agent's own signed-in MLS tab. It needs a browser Claude can use, such as Claude in Chrome on a computer. Tell them to have three things in order before using it: their MLS and broker allow it, model training is turned off for their Claude account, and they use their own MLS login. Do not open the MLS during setup.
+
+For anything else missing, tell them to open this plugin's page in Claude, choose the **Connectors** tab, and connect it there. If they cannot add one on a work plan, their plan's owner has to turn it on first. Never ask for a password or a code in chat.
 
 Before they connect work email, mention in one line that they should follow their brokerage's rules on using AI tools with client information.
 

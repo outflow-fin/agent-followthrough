@@ -33,6 +33,15 @@ Find out which email account is connected and name it. Many agents have a person
 - **Zillow** is optional. It gives home pricing a rough starting point. It is not part of this plugin, so they add Zillow's own connector from Claude's connector directory. For a full CMA, they use the MLS lookup or attach the sales they want compared.
 - **MLS lookup** is optional. Claude can read how to book each home on a tour, and recent sales for pricing, from the agent's own signed-in MLS tab. It needs a browser Claude can use, such as Claude in Chrome on a computer. Tell them to have three things in order before using it: their MLS and broker allow it, model training is turned off for their Claude account, and they use their own MLS login. Do not open the MLS during setup.
 
+**If texts are not connected and they want them,** give these steps with the link, and nothing more. It needs a Mac.
+
+1. Download it: https://github.com/outflow-fin/agent-followthrough/raw/main/downloads/agent-followthrough-texts.mcpb
+2. Double-click the file and choose Install.
+3. In System Settings, open Privacy & Security, then Full Disk Access, and turn on Claude.
+4. Quit and reopen Claude, then say "set me up" again to check it.
+
+If it will not install on a work plan, their plan's owner may have to allow it.
+
 For anything else missing, tell them to open this plugin's page in Claude, choose the **Connectors** tab, and connect it there. If they cannot add one on a work plan, their plan's owner has to turn it on first. Never ask for a password or a code in chat.
 
 Before they connect work email, mention in one line that they should follow their brokerage's rules on using AI tools with client information.

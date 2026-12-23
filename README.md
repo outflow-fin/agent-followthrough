@@ -2,6 +2,8 @@
 
 A Claude plugin that helps real estate agents keep up with clients, plan showings, price homes, prepare forms, and draft MLS listings. Nothing is sent, booked, or published without your yes.
 
+Designed and tested by Nathan Kim, a licensed California agent working in brokerage operations. Written with Claude.
+
 ## Install
 
 1. In Claude, open Explore in the sidebar, then the Plugins tab. In some accounts, the sidebar shows Plugins or Customize instead.
